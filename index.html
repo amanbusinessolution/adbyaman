@@ -140,21 +140,13 @@ src="https://www.facebook.com/tr?id=29584104761209173&ev=PageView&noscript=1"
   .sec-sub{text-align:center;color:var(--muted);font-size:13px;font-weight:500;margin-top:8px}
 
   footer{
-    position:relative;z-index:1;text-align:center;padding:24px 16px 118px;
+    position:relative;z-index:1;text-align:center;padding:24px 16px 30px;
     font-size:10.5px;color:#5a6c95;line-height:1.75;
   }
   footer .ad-line{margin-bottom:10px;font-family:'Orbitron',sans-serif;font-size:12px;letter-spacing:.03em}
   footer .ad-line a{color:#8fff57;text-decoration:none;font-weight:800;text-shadow:0 0 14px rgba(143,255,87,.65)}
   footer .warn{color:#ff8f80;font-weight:600}
 
-  /* sticky bottom CTA (phone only page) */
-  .sticky{
-    position:fixed;left:50%;bottom:0;z-index:20;width:100%;max-width:480px;
-    transform:translateX(-50%);
-    padding:10px 16px calc(12px + env(safe-area-inset-bottom));
-    background:linear-gradient(180deg,rgba(5,7,15,0),rgba(5,7,15,.94) 38%);
-  }
-  .sticky .cta{animation:none}
 
   @media (max-width:360px){
     .wrap{padding:0 13px}
@@ -162,7 +154,6 @@ src="https://www.facebook.com/tr?id=29584104761209173&ev=PageView&noscript=1"
     .ring{width:190px}
     h1{font-size:30px}
     .pill{font-size:10px;padding:5px 9px}
-    .sticky{padding-left:13px;padding-right:13px}
   }
   @media (prefers-reduced-motion:reduce){
     *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -223,12 +214,6 @@ src="https://www.facebook.com/tr?id=29584104761209173&ev=PageView&noscript=1"
   <span class="warn">We never ask for payment or account access. Beware of fake admins.</span> 18+ only.</p>
 </footer>
 
-<div class="sticky">
-  <a class="cta" href="#" data-join>
-    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.25.25-.45.45-.9.45l.3-4.6L18 7c.36-.3-.1-.5-.55-.2L7.4 13.2l-4.5-1.4c-.98-.3-1-.98.2-1.45l17.6-6.8c.81-.3 1.55.2 1.2 1.75Z" fill="#02180b"/></svg>
-    Join Telegram Now
-  </a>
-</div>
 
 <script>
   // ================== EDIT THIS ONE LINE ==================
